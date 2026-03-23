@@ -8,15 +8,19 @@ plugins {
 }
 
 android {
-    namespace = "org.delcom.pam_p5_ifs18005"
+    namespace = "org.delcom.pam_proyek1_ifs23008"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
         }
     }
 
+    buildFeatures {
+        buildConfig = true
+    }
+
     defaultConfig {
-        applicationId = "org.delcom.pam_p5_ifs18005"
+        applicationId = "org.delcom.pam_proyek1_ifs23008"
         minSdk = 29
         targetSdk = 36
         versionCode = 1
@@ -24,7 +28,7 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        buildConfigField("String", "BASE_URL", "\"https://pam-2026-p5-ifs18005-be.delcom.org:8080/\"")
+        buildConfigField("String", "BASE_URL", "\"https://pam-2026-proyek1-ifs23008-be.yosep.fun:8080/\"")
     }
 
     buildTypes {
@@ -63,7 +67,8 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
-
+    // DataStore Preferences
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
     // Add Library
     // ================================================
     // Material 3
